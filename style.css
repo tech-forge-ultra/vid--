@@ -1,0 +1,20 @@
+:root { color-scheme: dark; }
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background-color: #070a12;
+      color: #f1f5f9;
+    }
+    .font-hindi { font-family: 'Noto Sans Devanagari', 'Inter', sans-serif; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0b1120; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    .phone-bezel {
+      background: linear-gradient(145deg, #1e293b 0%, #090d16 100%);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(148, 163, 184, 0.2);
+    }
+    @keyframes recPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.18); }
+    }
+    .rec-dot { animation: recPulse 1s ease-in-out infinite; }
